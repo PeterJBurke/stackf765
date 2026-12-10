@@ -4,8 +4,8 @@ An open-hardware **ArduPilot flight controller** built around the STM32F765:
 two stacked 31.5 × 48 mm boards on a 20 × 20 mm mount, plus a small USB / buzzer / boot
 board on a cable. Every connection except the battery and ESC power wires is a labelled 0.1 inch (Dupont) right-angle pin on the upper board: a 3 × 12 header at the front, and a 3 × 9 header at the back for motors, LED and companion-computer power.
 
-**[3D project page](https://peterjburke.github.io/boards/stackf765/)** ·
-**[Drone viewer](https://peterjburke.github.io/boards/stackf765/drone/)** ·
+**[3D project page](https://peterjburke.github.io/stackf765/)** ·
+**[Drone viewer](https://peterjburke.github.io/stackf765/drone/)** ·
 [Pinout](docs/pinout.md) · [How it works](docs/design.md) · [Order boards](docs/manufacturing.md) ·
 [Assemble](docs/assembly.md) · [First power-up](docs/bringup.md) · [Firmware](docs/firmware.md) ·
 [Verification](docs/verification.md)
