@@ -4573,7 +4573,7 @@
 	)
 	(symbol
 		(lib_id "fcpwr:GND")
-		(at 49.53 57.15 0)
+		(at 49.53 57.15 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4594,7 +4594,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 49.53 60.96 0)
+			(at 49.53 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6210,6 +6210,7 @@
 	(symbol
 		(lib_id "Device:C")
 		(at 241.3 63.5 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6219,7 +6220,7 @@
 		(dnp no)
 		(uuid "ccc882d3-a886-5d36-882b-06035b713c6b")
 		(property "Reference" "C6"
-			(at 243.3 62.5 0)
+			(at 239.3 62.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6230,7 +6231,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 243.3 64.5 0)
+			(at 239.3 64.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6432,7 +6433,7 @@
 			)
 		)
 		(property "Value" "SMF5.0CA"
-			(at 51.53 64.5 0)
+			(at 53.34 67.056 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7035,7 +7036,7 @@
 	)
 	(symbol
 		(lib_id "fcpwr:VBUS")
-		(at 49.53 69.85 0)
+		(at 49.53 69.85 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7056,7 +7057,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 49.53 66.294 0)
+			(at 49.53 73.406 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

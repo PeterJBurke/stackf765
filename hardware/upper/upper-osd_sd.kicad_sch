@@ -3945,6 +3945,7 @@
 	(symbol
 		(lib_id "Device:Crystal_GND24")
 		(at 35.56 105.41 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3954,7 +3955,7 @@
 		(dnp no)
 		(uuid "2f60951f-b3ba-51b0-b462-7f79bf08f165")
 		(property "Reference" "Y2"
-			(at 38.735 100.33 0)
+			(at 32.385 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3965,7 +3966,7 @@
 			)
 		)
 		(property "Value" "27MHz 10pF"
-			(at 38.735 102.235 0)
+			(at 32.385 102.235 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
